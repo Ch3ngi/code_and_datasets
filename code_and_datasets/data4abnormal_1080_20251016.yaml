@@ -1,0 +1,8 @@
+train: d:/deeplearning/data4abnormal_1080_20251016/VOCdevkit/train/images  # train images (relative to 'path') 128 images
+val: d:/deeplearning/data4abnormal_1080_20251016/VOCdevkit/val/images  # val images (relative to 'path') 128 images
+test: d:/deeplearning/data4abnormal_1080_20251016/VOCdevkit/test/images
+
+nc: 2
+
+# Classes
+names: ['stem','abnormal']
